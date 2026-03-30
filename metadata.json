@@ -1,0 +1,5 @@
+{
+  "name": "ClinicFlow - Doctor Appointment System",
+  "description": "A modular, responsive clinic website with appointment booking, Supabase integration, and WhatsApp notifications.",
+  "requestFramePermissions": ["geolocation"]
+}
